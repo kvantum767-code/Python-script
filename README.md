@@ -1,4 +1,4 @@
- Python Mini Projects
+# Python Mini Projects
 
 Колекція невеликих консольних утиліт.
 
